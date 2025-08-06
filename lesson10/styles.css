@@ -1,0 +1,489 @@
+.box_one{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+}
+
+.box_two{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 100px;
+    margin-top: -100px;
+}
+
+.box_three{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 200px;
+    margin-top: -100px;
+}
+
+.box_four{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 300px;
+    margin-top: -100px;
+}
+
+.box_five{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 400px;
+    margin-top: -100px;
+}
+
+.box_six{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 500px;
+    margin-top: -100px;
+}
+.box_seven{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 600px;
+    margin-top: -100px;
+}
+
+.box_eight{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 700px;
+    margin-top: -100px;
+}
+.box_nine{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+}
+
+.box_ten{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 100px;
+    margin-top: -100px;
+}
+
+.box_eleven{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 200px;
+    margin-top: -100px;
+}
+
+.box_twelve{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 300px;
+    margin-top: -100px;
+}
+
+.box_thirteen{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 400px;
+    margin-top: -100px;
+}
+
+.box_fourteen{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 500px;
+    margin-top: -100px;
+}
+.box_fifteen{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 600px;
+    margin-top: -100px;
+}
+
+.box_sixteen{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 700px;
+    margin-top: -100px;
+}
+.box_seventeen{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+}
+
+.box_eighteen{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 100px;
+    margin-top: -100px;
+}
+
+.box_nineteen{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 200px;
+    margin-top: -100px;
+}
+
+.box_twenty{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 300px;
+    margin-top: -100px;
+}
+
+.box_twenty-one{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 400px;
+    margin-top: -100px;
+}
+
+.box_twenty-two{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 500px;
+    margin-top: -100px;
+}
+.box_twenty-three{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 600px;
+    margin-top: -100px;
+}
+
+.box_twenty-four{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 700px;
+    margin-top: -100px;
+}
+.box_twenty-five{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+}
+
+.box_twenty-six{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 100px;
+    margin-top: -100px;
+}
+
+.box_twenty-seven{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 200px;
+    margin-top: -100px;
+}
+
+.box_twenty-eight{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 300px;
+    margin-top: -100px;
+}
+
+.box_twenty-nine{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 400px;
+    margin-top: -100px;
+}
+
+.box_thirty{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 500px;
+    margin-top: -100px;
+}
+.box_thirty-one{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 600px;
+    margin-top: -100px;
+}
+
+.box_thirty-two{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 700px;
+    margin-top: -100px;
+}
+
+.box_thirty-three{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+}
+
+.box_thirty-four{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 100px;
+    margin-top: -100px;
+}
+
+.box_thirty-five{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 200px;
+    margin-top: -100px;
+}
+
+.box_thirty-six{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 300px;
+    margin-top: -100px;
+}
+
+.box_thirty-seven{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 400px;
+    margin-top: -100px;
+}
+
+.box_thirty-eight{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 500px;
+    margin-top: -100px;
+}
+.box_thirty-nine{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 600px;
+    margin-top: -100px;
+}
+
+.box_forty {
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 700px;
+    margin-top: -100px;
+}
+
+.box_forty-one{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+}
+
+.box_forty-two{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 100px;
+    margin-top: -100px;
+}
+
+.box_forty-three{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 200px;
+    margin-top: -100px;
+}
+
+.box_forty-four{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 300px;
+    margin-top: -100px;
+}
+
+.box_forty-five{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 400px;
+    margin-top: -100px;
+}
+
+.box_forty-six{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 500px;
+    margin-top: -100px;
+}
+.box_forty-seven{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 600px;
+    margin-top: -100px;
+}
+
+.box_forty-eight{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 700px;
+    margin-top: -100px;
+}
+
+.box_forty-nine{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+}
+
+.box_fifty{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 100px;
+    margin-top: -100px;
+}
+
+.box_fifty-one{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 200px;
+    margin-top: -100px;
+}
+
+.box_fifty-two{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 300px;
+    margin-top: -100px;
+}
+
+.box_fifty-three{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 400px;
+    margin-top: -100px;
+}
+
+.box_fifty-four{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 500px;
+    margin-top: -100px;
+}
+.box_fifty-five{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 600px;
+    margin-top: -100px;
+}
+
+.box_fifty-six{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 700px;
+    margin-top: -100px;
+}
+
+
+
+.box_fifty-seven{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+}
+
+.box_fifty-eight{
+    background-color: blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 100px;
+    margin-top: -100px;
+}
+
+.box_fifty-nine{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 200px;
+    margin-top: -100px;
+}
+
+.box_sixty{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 300px;
+    margin-top: -100px;
+}
+
+.box_sixty-one{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    margin-left: 400px;
+    margin-top: -100px;
+}
+
+.box_sixty-two{
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 500px;
+    margin-top: -100px;
+}
+.box_sixty-three{
+    background-color:black;
+    width: 100px;
+    height: 100px;
+    margin-left: 600px;
+    margin-top: -100px;
+}
+
+.box_sixty-four{    
+    background-color:blue;
+    width: 100px;
+    height: 100px;
+    margin-left: 700px;
+    margin-top: -100px;
+}
+
+
+
